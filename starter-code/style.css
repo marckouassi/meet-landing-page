@@ -1,0 +1,115 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: whitesmoke;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.entete {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 40px 80px;
+}
+
+.entete-img1 img {
+    max-width: 100%;
+    width: 300px;
+}
+
+.entete-img2 img {
+    max-width: 100%;
+    width: 300px;
+}
+
+.entete-milieu {
+    text-align: center;
+    max-width: 500px;
+}
+
+.milieu-button button {
+    gap: 10px;
+    font-display: flex;
+}
+
+.milieu-texte {
+    margin-bottom: 20px;
+}
+
+.button1{
+    background-color: rgba(20, 116, 102, 0.879);
+    color: white;
+    padding: 8px 30px;
+    border-radius: 20px;
+    cursor: pointer;
+    border: none;
+    font-weight: 1000;
+}
+
+.button2 {
+    background-color: blueviolet;
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.milieu-titre {
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 1000;
+}
+.container {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    flex-direction: column;
+}
+
+.container-num {
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+
+.image {
+    width: 250px;
+    margin-right: 20px;
+    margin-bottom: 40px;
+}
+
+.texte {
+    text-align: center;
+}
+
+.texte-petit {
+    color: rgba(20, 116, 102, 0.879);
+    margin-bottom: 5px;
+    font-weight: 1000;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.texte-titre {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: 20px;
+}
+
+.paragraphe {
+    text-align: center;
+    width: 450px;
+    color: rgb(149, 164, 162) ;
+}
